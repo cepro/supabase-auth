@@ -157,6 +157,12 @@ func RequestTracing() func(http.Handler) http.Handler {
 
 			next.ServeHTTP(&writer, r)
 
+			// The chi route pattern is only known once routing has run, so add
+			// it to otelhttp's per-request Labeler after serving.
+			if labeler, ok := otelhttp.LabelerFromContext(r.Context()); ok {
+				labeler.Add(addMetricAttributes(r)...)
+			}
+
 			if originalUserAgent != "" {
 				r.Header.Set("X-Gotrue-Original-User-Agent", originalUserAgent)
 				r.Header.Set("User-Agent", "stripped")
@@ -166,7 +172,6 @@ func RequestTracing() func(http.Handler) http.Handler {
 		otelHandler := otelhttp.NewHandler(
 			http.HandlerFunc(fn),
 			"api",
-			otelhttp.WithMetricAttributesFn(addMetricAttributes),
 		)
 
 		return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {

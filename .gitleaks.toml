@@ -1,0 +1,15 @@
+title = "supabase-auth secret scanning"
+
+[extend]
+useDefault = true
+
+# Keep real and historical credentials visible. Add only narrowly scoped,
+# reviewed test-fixture exceptions; never ignore entire credential files.
+
+[[rules]]
+id = "generic-api-key"
+[[rules.allowlists]]
+description = "Public WebAuthn authenticator AAGUID UUID registry"
+condition = "AND"
+paths = ['''^internal/utilities/aaguids\.json$''']
+regexes = ['''(?i)^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$''']

@@ -2,6 +2,8 @@
 pre-commit:
   parallel: true
   commands:
+    gitleaks:
+      run: gitleaks git --pre-commit --staged --redact
     gofmt:
       glob: "*.go"
       run: make check-format

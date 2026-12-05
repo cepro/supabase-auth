@@ -1,0 +1,73 @@
+# Owner reviewed 2026-12-05: inherited Supabase test/example/OpenAPI/lockfile artifacts.
+# These values were never used by this organization.
+# Exact commit/path/rule/line fingerprints; new findings remain subject to scanning.
+
+# api/external_linkedin_test.go — linkedin-client-id
+786efeecaaac1b7e4cec4d51c9fcdf8491bc76a1:api/external_linkedin_test.go:linkedin-client-id:108
+786efeecaaac1b7e4cec4d51c9fcdf8491bc76a1:api/external_linkedin_test.go:linkedin-client-id:122
+786efeecaaac1b7e4cec4d51c9fcdf8491bc76a1:api/external_linkedin_test.go:linkedin-client-id:80
+895fc2a4d4d2f02a8568c23d3086f735ac67ed28:api/external_linkedin_test.go:linkedin-client-id:169
+
+# api/saml_test.go — generic-api-key
+41668b77c23003296ef642f7565fb97375b4fef2:api/saml_test.go:generic-api-key:19
+
+# conf/saml_test.go — generic-api-key
+91fa9bd3935a563f717c91acce956d789162e127:conf/saml_test.go:generic-api-key:28
+91fa9bd3935a563f717c91acce956d789162e127:conf/saml_test.go:generic-api-key:49
+91fa9bd3935a563f717c91acce956d789162e127:conf/saml_test.go:generic-api-key:72
+91fa9bd3935a563f717c91acce956d789162e127:conf/saml_test.go:generic-api-key:86
+
+# example.env — generic-api-key
+36fca93fd60c00c78878550eebc6cc03481a78cd:example.env:generic-api-key:1
+36fca93fd60c00c78878550eebc6cc03481a78cd:example.env:generic-api-key:18
+be96fc1243a5d6111538e88e6215ca154cba1d96:example.env:generic-api-key:146
+
+# example.env — sendgrid-api-token
+36fca93fd60c00c78878550eebc6cc03481a78cd:example.env:sendgrid-api-token:12
+
+# example.env — twitch-api-token
+647c0cbe44723a99e5979b8854224b2d33a85b78:example.env:twitch-api-token:74
+647c0cbe44723a99e5979b8854224b2d33a85b78:example.env:twitch-api-token:75
+
+# glide.lock — sourcegraph-access-token
+5babe03d2b0557a64026efca92012dafb015d818:glide.lock:sourcegraph-access-token:250
+5babe03d2b0557a64026efca92012dafb015d818:glide.lock:sourcegraph-access-token:252
+
+# hack/test.env — generic-api-key
+41668b77c23003296ef642f7565fb97375b4fef2:hack/test.env:generic-api-key:100
+e4a475820b2dc1f985bd37df15a8ab9e781626f5:hack/test.env:generic-api-key:119
+
+# hack/test_asymmetric.env — generic-api-key
+162788ff960c060318324f11f673c09c0da41d5e:hack/test_asymmetric.env:generic-api-key:1
+162788ff960c060318324f11f673c09c0da41d5e:hack/test_asymmetric.env:generic-api-key:129
+162788ff960c060318324f11f673c09c0da41d5e:hack/test_asymmetric.env:generic-api-key:134
+
+# internal/api/auth_test.go — generic-api-key
+36d712d27f66721adf58a93ffb9e43d5cc915eca:internal/api/auth_test.go:generic-api-key:64
+
+# internal/api/provider/oidc_test.go — jwt
+57e336e9c0d8f8fc27e5efeecf06bff5507fef54:internal/api/provider/oidc_test.go:jwt:80
+8eaba351d51b71e92b5c06b39fbc597afb107924:internal/api/provider/oidc_test.go:jwt:50
+aab7c3481219f136729d80d37731aa64fb8c380a:internal/api/provider/oidc_test.go:jwt:22
+f94f97e8d3e530d730d9352a14b477fd33548df2:internal/api/provider/oidc_test.go:jwt:86
+
+# internal/api/saml_test.go — generic-api-key
+5b95ff82f6745d25be5eb66d4843d7362c2582a8:internal/api/saml_test.go:generic-api-key:20
+
+# internal/api/token_test.go — generic-api-key
+dea5b8e5353ea240c658b030325432ce512f18a8:internal/api/token_test.go:generic-api-key:911
+
+# internal/conf/saml_test.go — generic-api-key
+5b95ff82f6745d25be5eb66d4843d7362c2582a8:internal/conf/saml_test.go:generic-api-key:290
+5b95ff82f6745d25be5eb66d4843d7362c2582a8:internal/conf/saml_test.go:generic-api-key:293
+bc57c1c25769905b29bfc9e89bf3d6b65b1030ea:internal/conf/saml_test.go:generic-api-key:214
+
+# internal/reloader/testdata/50_example.env — generic-api-key
+6ee009163bfe451e2a0b923705e073928a12c004:internal/reloader/testdata/50_example.env:generic-api-key:191
+
+# internal/reloader/testdata/60_example_newline.env — generic-api-key
+f2af4b250dc7d351ee8d0ede3a814439cac43fee:internal/reloader/testdata/60_example_newline.env:generic-api-key:196
+
+# openapi.yaml — generic-api-key
+80fd43270fdbcb79e7a2e0b5bce484bd29d9ab49:openapi.yaml:generic-api-key:87
+cf47ec2d356e63d976b2b9338f3bc5ae29db3a0e:openapi.yaml:generic-api-key:91

@@ -18,3 +18,7 @@ tracked and scanned. Use sanitized examples for shared request files.
 
 Hooks are an early warning and can be bypassed. CI and GitHub push protection
 provide independent checks. Keep full-history reports private and redacted.
+
+## Owner-reviewed exceptions (2026-12-05)
+
+The owner confirmed the inherited Supabase examples/tests were never used by this organization. `.gitleaksignore` records exact historical finding fingerprints, including upstream Go fixtures, environment examples, OpenAPI examples, and lockfile hashes. New secrets and new occurrences remain scanned.
